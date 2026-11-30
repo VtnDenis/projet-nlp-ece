@@ -29,7 +29,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATA_DIR = Path(__file__).parent / "data"
+DATA_DIR = Path(__file__).parent.parent / "data"
 MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
 
 LO, HI = 0.15, 0.61  # bornes de calibration : 25e et 99e percentiles des cosinus mesures

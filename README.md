@@ -1,6 +1,6 @@
-# Cartographie des compétences — recommandation de profils par analyse sémantique
+# Cartographie des compétences : recommandation de profils par analyse sémantique
 
-**Projet NLP — ECE ING5 Data & IA**
+**Projet NLP, ECE ING5 Data & IA**
 
 Un utilisateur décrit son parcours en langage naturel dans un questionnaire web. Le moteur
 compare le **sens** de ses réponses à un référentiel de compétences (embeddings SBERT +
@@ -8,16 +8,24 @@ similarité cosinus), calcule un **score de couverture** par bloc de compétence
 **affinité** pour chaque métier, et recommande les 3 profils les plus adaptés avec une
 explication auditable.
 
+## Aperçu
+
+![Questionnaire Streamlit](assets/streamlit-questionnaire.png)
+
+![Résultats : radar des blocs et classement des métiers](assets/streamlit-resultats.png)
+
+![Détail du top 1 : décomposition, forces et gaps](assets/streamlit-top3.png)
+
 ## Démarrage
 
 ```bash
 # moteur + application
 uv venv .venv --python 3.12
 VIRTUAL_ENV=.venv uv pip install -r requirements.txt
-.venv/bin/streamlit run app.py
+.venv/bin/streamlit run src/app.py
 
 # auto-vérification du moteur (3 personas + 1 profil hors champ)
-.venv/bin/python engine.py
+.venv/bin/python src/engine.py
 
 ```
 
@@ -26,14 +34,13 @@ Premier lancement : téléchargement du modèle SBERT (~470 Mo), ensuite mis en 
 ## Structure
 
 ```
-app.py                 application Streamlit (questionnaire -> résultats)
-engine.py              moteur : embeddings, scoring, explicabilité, plan de progression
-llm.py                 narration optionnelle via OmniRoute (repli déterministe sinon)
+src/app.py             application Streamlit (questionnaire -> résultats)
+src/engine.py          moteur : embeddings, scoring, explicabilité, plan de progression
+src/llm.py             narration optionnelle via OmniRoute (repli déterministe sinon)
 data/competencies.csv  30 compétences, 6 blocs, descriptions en langage naturel
 data/jobs.csv          8 métiers, compétences requises + description de poste
 data/growth_actions.csv  actions concrètes par compétence (plan d'action)
 data/responses/        réponses utilisateur sauvegardées (JSON)
-slides.md              plan de la présentation
 ```
 
 ## Jeu de données de référence
@@ -59,7 +66,7 @@ la phrase qui porte du sens pour SBERT. Chaque métier référence une liste de 
 (`C01;C02;...`), une compétence pouvant appartenir à plusieurs métiers.
 
 Prétraitement : minuscules, accents et espaces normalisés. Pas de stemming ni de suppression
-de stop words — SBERT est entraîné sur des phrases naturelles et un nettoyage agressif
+de stop words : SBERT est entraîné sur des phrases naturelles et un nettoyage agressif
 détruirait le contexte.
 
 ## Méthode
@@ -101,7 +108,7 @@ La projection est explicitement présentée comme une hypothèse (« niveau cibl
 pas comme une prédiction. Invariant testé dans `engine.py` :
 `somme des gains == affinité projetée − affinité actuelle`.
 
-## Bonus — narration LLM via OmniRoute (optionnel)
+## Bonus : narration LLM via OmniRoute (optionnel)
 
 Le bouton « Rédiger mon plan personnalisé » envoie au LLM **uniquement** le plan déjà
 calculé (métier visé, scores, gains, statuts, actions) et lui demande une reformulation.
@@ -138,12 +145,12 @@ Garde-fous :
 | Analyste junior (pandas, SQL, dashboards) | Analyste Junior | 75 % |
 | NLP / ML engineer (transformers, SBERT, Docker) | NLP Engineer | 58 % |
 | Pilotage de projet (jalons, comité de direction) | Chef de projet Data | 67 % |
-| Hors champ (marketing digital) | — | 16 % |
+| Hors champ (marketing digital) | aucun | 16 % |
 
 Ablation TF-IDF vs SBERT :
 
 - au niveau **métier**, un TF-IDF est compétitif quand l'utilisateur reprend le vocabulaire du
-  référentiel — c'est rapporté tel quel ;
+  référentiel, c'est rapporté tel quel ;
 - au niveau **compétence**, sur 6 formulations paraphrasées sans vocabulaire commun :
   **SBERT hit@1 = 3/6, hit@5 = 5/6, rang moyen 3,8** contre **TF-IDF 1/6, 1/6, rang moyen 12,7**.
 

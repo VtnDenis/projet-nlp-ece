@@ -15,7 +15,7 @@ import streamlit as st
 import engine
 import llm
 
-RESPONSES_DIR = Path(__file__).parent / "data" / "responses"
+RESPONSES_DIR = Path(__file__).parent.parent / "data" / "responses"
 
 # Outils déclarés -> compétence du référentiel (canal déclaratif, pas du texte libre)
 SKILLS = {
