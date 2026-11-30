@@ -1,0 +1,31 @@
+CompetencyID,Action,Format,Duree,Ressource
+C01,"Refaire un nettoyage complet sur un jeu de données public : doublons, valeurs manquantes, types, rapport avant/après.",Projet guidé,"2 jours",pandas.pydata.org/docs
+C02,"Reproduire 20 manipulations pandas (groupby, merge, pivot) sur un même jeu de données et documenter chaque étape.",Exercices,"1 jour",pandas.pydata.org/docs
+C03,"Résoudre 30 requêtes SQL progressives (jointures, agrégations, fenêtres) sur une base d'exemple.",Exercices,"2 jours",sqlbolt.com
+C04,"Écrire un script Python qui automatise un traitement répétitif (nettoyage + export) avec fonction et tests.",Projet guidé,"2 jours",docs.python.org
+C05,"Mener une EDA complète et rédiger 5 conclusions actionnables à partir des graphiques.",Projet guidé,"2 jours",seaborn.pydata.org
+C06,"Calculer et interpréter moyenne/médiane/écart-type/distribution sur 3 jeux de données différents.",Exercices,"1 jour",scipy-lectures.org
+C07,"Appliquer un t-test et un chi2 sur des données réelles et rédiger l'interprétation des p-values.",Exercices,"1 jour",scipy-lectures.org
+C08,"Entraîner une régression linéaire et logistique, comparer les coefficients et les résidus.",Projet guidé,"1,5 jour",scikit-learn.org
+C09,"Simuler un échantillonnage et estimer un intervalle de confiance par bootstrap.",Exercices,"1 jour",scipy-lectures.org
+C10,"Concevoir un A/B test : hypothèses, taille d'échantillon, test statistique et conclusion.",Projet guidé,"2 jours",abtestguide.com
+C11,"Entraîner et comparer 3 classifieurs (arbre, forêt, gradient boosting) sur un jeu tabulaire.",Projet guidé,"2 jours",scikit-learn.org
+C12,"Segmenter une base clients avec k-means et caractériser chaque cluster.",Projet guidé,"1,5 jour",scikit-learn.org
+C13,"Construire un réseau de neurones simple en PyTorch sur un jeu de classification d'images.",Projet guidé,"3 jours",pytorch.org/tutorials
+C14,"Mettre en place une validation croisée et comparer précision/rappel/F1/AUC sur un même modèle.",Exercices,"1 jour",scikit-learn.org
+C15,"Créer 10 variables dérivées pertinentes et mesurer leur apport réel au modèle.",Projet guidé,"1,5 jour",scikit-learn.org
+C16,"Construire un pipeline de prétraitement texte (tokenization, stop words, lemmatisation) et mesurer l'effet.",Projet guidé,"1 jour",nltk.org
+C17,"Encoder un corpus avec SBERT et afficher les voisins sémantiques de 10 phrases.",Exercices,"1 jour",sbert.net
+C18,"Utiliser un modèle Hugging Face en zero-shot et comparer avec un fine-tuning léger.",Projet guidé,"2 jours",huggingface.co/docs/transformers
+C19,"Implémenter une recherche par similarité cosinus et évaluer la pertinence des résultats.",Projet guidé,"1,5 jour",sbert.net
+C20,"Indexer un corpus dans FAISS et construire une recherche top-k.",Projet guidé,"1,5 jour",github.com/facebookresearch/faiss
+C21,"Gérer un dépôt Git avec branches, pull request et revue de code sur un projet personnel.",Exercices,"1 jour",git-scm.com/book
+C22,"Exposer un modèle en API REST avec FastAPI et la documenter automatiquement.",Projet guidé,"1,5 jour",fastapi.tiangolo.com
+C23,"Conteneuriser une application (Dockerfile + docker compose) et la lancer sur une autre machine.",Projet guidé,"1,5 jour",docs.docker.com/get-started
+C24,"Automatiser un pipeline ETL planifié avec Airflow ou cron, avec gestion des erreurs.",Projet guidé,"2 jours",airflow.apache.org
+C25,"Déployer un service sur un cloud gratuit (Cloud Run, Render, VM) et superviser les logs.",Projet guidé,"2 jours",cloud.google.com/free
+C26,"Construire 3 graphiques respectant les règles de lisibilité (tri, échelle, couleurs, titre).",Exercices,"1 jour",datavizproject.com
+C27,"Développer une petite application Streamlit interactive avec filtres et export.",Projet guidé,"1,5 jour",docs.streamlit.io
+C28,"Présenter une analyse en 5 minutes à un public non technique et recueillir les questions.",Exercice oral,"1 jour",storytellingwithdata.com
+C29,"Rédiger un rapport d'analyse structuré (contexte, méthode, résultats, recommandations).",Livrable,"1,5 jour",writing.ecce.fr
+C30,"Piloter un mini-projet avec jalons, backlog et rétrospective hebdomadaire.",Projet guidé,"2 jours",atlassian.com/agile

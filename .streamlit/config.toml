@@ -1,0 +1,9 @@
+[server]
+# Le venv (milliers de fichiers) faisait deborder la file inotify de Streamlit :
+# les evenements etaient perdus et les modifications de engine.py n'etaient pas
+# rechargees a chaud ("module 'engine' has no attribute ..."). On l'exclut.
+fileWatcherType = "poll"
+folderWatchBlacklist = [".venv", "__pycache__", "data", ".git"]
+
+[client]
+showErrorDetails = "full"

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/responses/*.json
+.agents/skills/developing-with-streamlit
+.ipynb_checkpoints/
+.DS_Store
+Projet - Analyse*.pdf

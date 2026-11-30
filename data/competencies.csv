@@ -1,0 +1,31 @@
+CompetencyID,Competency,Description,BlockID,BlockName,Keywords
+C01,Nettoyage de données,"Nettoyer et préparer un jeu de données : valeurs manquantes, doublons, formats, données aberrantes.","B1",Analyse de données,nettoyage;cleaning;missing;préparation
+C02,Manipulation de données tabulaires,"Manipuler des tableaux de données avec pandas : filtres, jointures, agrégations, groupby.","B1",Analyse de données,pandas;dataframe;groupby;jointure
+C03,SQL,"Écrire des requêtes SQL pour interroger, joindre et agréger des données dans une base relationnelle.","B1",Analyse de données,sql;requête;base de données;agrégation
+C04,Programmation Python,"Développer des scripts et des pipelines de traitement de données en Python.","B1",Analyse de données,python;script;pipeline;programmation
+C05,Analyse exploratoire,"Explorer un jeu de données pour identifier des tendances, des corrélations et des anomalies.","B1",Analyse de données,EDA;exploration;corrélation;tendance
+C06,Statistiques descriptives,"Calculer et interpréter des statistiques descriptives : moyenne, médiane, écart-type, distribution.","B2",Statistiques,descriptive;moyenne;variance;distribution
+C07,Tests statistiques,"Mettre en place des tests d'hypothèses (t-test, chi2, ANOVA) et interpréter les p-values.","B2",Statistiques,test;hypothèse;p-value;significativité
+C08,Régression,"Modéliser une relation entre variables avec une régression linéaire ou logistique.","B2",Statistiques,régression;linéaire;logistique;modélisation
+C09,Probabilités et échantillonnage,"Raisonner en probabilités, gérer le biais d'échantillonnage et les intervalles de confiance.","B2",Statistiques,probabilité;échantillon;confiance;biais
+C10,Expérimentation A/B,"Concevoir et analyser un test A/B pour mesurer l'impact d'une modification produit.","B2",Statistiques,AB test;expérimentation;impact;randomisation
+C11,Classification supervisée,"Entraîner et évaluer des modèles de classification supervisée : arbres, forêts aléatoires, gradient boosting.","B3",Machine Learning,classification;random forest;xgboost;supervisé
+C12,Clustering,"Segmenter des données avec des algorithmes non supervisés comme k-means ou DBSCAN.","B3",Machine Learning,clustering;k-means;segmentation;non supervisé
+C13,Réseaux de neurones,"Construire et entraîner des réseaux de neurones avec PyTorch ou TensorFlow.","B3",Machine Learning,deep learning;neural network;pytorch;tensorflow
+C14,Évaluation de modèles,"Évaluer un modèle avec validation croisée, matrice de confusion, précision, rappel, F1 et AUC.","B3",Machine Learning,évaluation;validation croisée;F1;AUC
+C15,Feature engineering,"Sélectionner, transformer et créer des variables pertinentes pour améliorer un modèle.","B3",Machine Learning,feature;variables;encodage;sélection
+C16,Prétraitement de texte,"Prétraiter du texte : tokenization, normalisation, suppression des stop words, lemmatisation.","B4",NLP,tokenization;stop words;lemmatisation;normalisation
+C17,Embeddings de texte,"Représenter des textes sous forme de vecteurs denses avec Word2Vec, GloVe, fastText ou SBERT.","B4",NLP,embeddings;word2vec;fasttext;sbert
+C18,Transformers,"Utiliser des modèles pré-entraînés de type BERT, GPT ou SBERT via Hugging Face.","B4",NLP,transformers;bert;hugging face;llm
+C19,Analyse sémantique,"Mesurer la similarité sémantique entre textes avec la similarité cosinus et des embeddings contextuels.","B4",NLP,sémantique;similarité;cosinus;contexte
+C20,Recherche d'information,"Construire un moteur de recherche sémantique avec un index vectoriel de type FAISS ou Chroma.","B4",NLP,recherche;faiss;chroma;vectoriel
+C21,Git,"Versionner du code et collaborer avec Git et GitHub : branches, pull requests, revue de code.","B5",Ingénierie et déploiement,git;github;version;branche
+C22,APIs et services web,"Exposer un modèle ou un traitement sous forme d'API REST avec FastAPI ou Flask.","B5",Ingénierie et déploiement,api;rest;fastapi;flask
+C23,Docker et conteneurisation,"Conteneuriser une application avec Docker pour garantir la reproductibilité du déploiement.","B5",Ingénierie et déploiement,docker;conteneur;image;déploiement
+C24,Pipelines de données,"Orchestrer des pipelines ETL/ELT et des workflows de données automatisés.","B5",Ingénierie et déploiement,etl;pipeline;airflow;orchestration
+C25,Cloud,"Déployer et opérer des ressources data sur un cloud : AWS, GCP ou Azure.","B5",Ingénierie et déploiement,cloud;aws;gcp;azure
+C26,Visualisation de données,"Créer des graphiques et des tableaux de bord lisibles avec matplotlib, plotly, Power BI ou Tableau.","B6",Visualisation et communication,dataviz;dashboard;plotly;power bi
+C27,Dataviz interactive,"Construire une application interactive de restitution de données avec Streamlit, Dash ou React.","B6",Visualisation et communication,streamlit;dash;interactif;application
+C28,Storytelling,"Présenter des résultats analytiques de manière claire et convaincante à un public non technique.","B6",Visualisation et communication,présentation;vulgarisation;pitch;communication
+C29,Rédaction de rapport,"Rédiger un rapport d'analyse structuré avec méthodologie, résultats et recommandations.","B6",Visualisation et communication,rapport;documentation;méthodologie;synthèse
+C30,Gestion de projet,"Planifier et piloter un projet data : périmètre, jalons, coordination d'équipe, méthodes agiles.","B6",Visualisation et communication,projet;agile;jalon;coordination

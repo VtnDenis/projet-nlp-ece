@@ -1,0 +1,9 @@
+JobID,JobTitle,RequiredCompetencies,JobDescription,Seniority
+J01,Data Analyst,"C01;C02;C03;C05;C06;C26;C28","Analyse les données de l'entreprise, construit des tableaux de bord et répond à des questions métier avec SQL et Python. Fait l'interface entre les données brutes et les équipes business pour éclairer les décisions.",Junior à confirmé
+J02,Data Scientist,"C01;C02;C04;C06;C08;C11;C14;C15;C28","Conçoit des modèles prédictifs, mène des expérimentations statistiques et transforme des données complexes en recommandations concrètes pour la prise de décision.",Confirmé
+J03,ML Engineer,"C04;C11;C13;C14;C15;C21;C22;C23;C24","Industrialise des modèles de machine learning : entraînement reproductible, mise en production, monitoring, performance et fiabilité des services prédictifs.",Confirmé à senior
+J04,NLP Engineer,"C04;C16;C17;C18;C19;C20;C22;C24","Développe des systèmes de traitement du langage naturel : recherche sémantique, classification de textes, modèles de langue et mise en production d'APIs NLP.",Confirmé
+J05,Data Engineer,"C02;C03;C04;C21;C23;C24;C25","Construit et maintient les infrastructures de données : ingestion, entrepôts de données, pipelines robustes, qualité et coûts maîtrisés.",Confirmé
+J06,BI Analyst,"C02;C03;C05;C06;C26;C27;C28;C29","Industrialise le reporting et les tableaux de bord décisionnels, définit les indicateurs clés et diffuse une culture de la donnée auprès des métiers.",Junior à confirmé
+J07,Chef de projet Data,"C28;C29;C30;C03;C21;C26","Pilote des projets data de bout en bout : cadrage du besoin, coordination des profils techniques, suivi des livrables, communication auprès des parties prenantes.",Senior
+J08,Analyste Junior,"C01;C02;C05;C06;C26;C29","Premier poste d'analyse de données : requêtes simples, nettoyage de jeux de données, premiers tableaux de bord et rapports, sous la supervision d'un profil senior.",Junior
